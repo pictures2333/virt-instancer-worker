@@ -1,0 +1,6 @@
+__pycache__
+database/database.db
+.env
+challenge/
+note.py
+tmp/

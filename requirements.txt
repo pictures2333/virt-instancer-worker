@@ -1,0 +1,5 @@
+libvirt-python
+pika
+sqlalchemy
+pydantic
+jinja2
